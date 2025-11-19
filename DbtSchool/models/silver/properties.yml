@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  
+
+  - name: silver_postcodes
+    config:
+      materialized: table
+      schema: silver
+    tests:
+        - all_nullvalues
+       

@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: source
+    database: ukschooldata
+    schema: source
+    tables:
+      - name: houseprices_source
+      - name: school_source
+      - name: filtered_postcodes

@@ -1,0 +1,45 @@
+[0m15:27:20.849132 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5BC018410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5BC01BEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5BC01AA50>]}
+
+
+============================== 15:27:20.996130 | e224925a-d99a-415c-bf5b-351039b67f16 ==============================
+[0m15:27:20.996130 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:27:20.997132 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'profiles_dir': 'C:\\Users\\ferra\\.dbt', 'target_path': 'None', 'log_format': 'default', 'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m15:28:07.960448 [debug] [MainThread]: Starter project path: C:\UkSchoolPostcode\.venv\Lib\site-packages\dbt\include\starter_project
+[0m15:28:07.997260 [info ] [MainThread]: 
+Your new dbt project "DbtSchool" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:28:07.998264 [info ] [MainThread]: Setting up your profile.
+[0m15:28:18.135491 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:28:18.136492 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:28:18.136492 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:33:34.326689 [info ] [MainThread]: Profile DbtSchool written to C:\Users\ferra\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:33:34.327696 [debug] [MainThread]: Command `dbt init` succeeded at 15:33:34.327696 after 373.63 seconds
+[0m15:33:34.327696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5D8726390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5D7E3B7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5D843D700>]}
+[0m15:33:34.328687 [debug] [MainThread]: Flushing usage events
+[0m15:33:35.130087 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:17:09.181101 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0873BCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0873B980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0873B710>]}
+
+
+============================== 23:17:09.196061 | e4609358-ce80-446d-9f97-02e5bdb0ef53 ==============================
+[0m23:17:09.196061 [info ] [MainThread]: Running with dbt=1.10.13
+[0m23:17:09.197080 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'cache_selected_only': 'False', 'profiles_dir': 'c:\\UkSchoolPostcode\\DbtSchool', 'target_path': 'None', 'use_colors': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt ', 'printer_width': '80', 'write_json': 'True'}
+[0m23:17:09.199070 [error] [MainThread]: Encountered an error:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+[0m23:17:09.200068 [debug] [MainThread]: Command `cli deps` failed at 23:17:09.199070 after 0.14 seconds
+[0m23:17:09.200068 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC080F9CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0806EAB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC08126930>]}
+[0m23:17:09.200068 [debug] [MainThread]: Flushing usage events
+[0m23:17:09.965677 [debug] [MainThread]: An error was encountered while trying to flush usage events

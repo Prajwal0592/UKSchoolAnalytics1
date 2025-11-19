@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: bronze_houseprices #  Must match the filename of a model -- including case sensitivity.
+    config:
+      materialized: table
+      schema: bronze
+    
+
+  - name: bronze_postcodes
+    config:
+      materialized: table
+      schema: bronze
+
+  - name: bronze_schooldata
+    config:
+        materialized: table
+        schema: bronze
+        
+
+    
+
